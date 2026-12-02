@@ -1,21 +1,11 @@
 {
-    "2026-11-30": {
-        "condition": "Mostly Sunny",
-        "is_raining": false,
-        "is_storming": false
-    },
-    "2026-12-01": {
-        "condition": "Patchy Fog then Sunny",
-        "is_raining": false,
-        "is_storming": false
-    },
     "2026-12-02": {
-        "condition": "Mostly Sunny",
+        "condition": "Partly Cloudy",
         "is_raining": false,
         "is_storming": false
     },
     "2026-12-03": {
-        "condition": "Partly Sunny",
+        "condition": "Mostly Cloudy",
         "is_raining": true,
         "is_storming": true
     },
@@ -30,8 +20,18 @@
         "is_storming": false
     },
     "2026-12-06": {
-        "condition": "Chance Rain Showers",
+        "condition": "Showers And Thunderstorms",
         "is_raining": true,
+        "is_storming": true
+    },
+    "2026-12-07": {
+        "condition": "Mostly Sunny",
+        "is_raining": false,
+        "is_storming": false
+    },
+    "2026-12-08": {
+        "condition": "Mostly Sunny",
+        "is_raining": false,
         "is_storming": false
     }
 }
