@@ -598,6 +598,29 @@
         "source": "VBC"
     },
     {
+        "title": "Elvis Birthday Concert",
+        "date": "January 8, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:30 PM - 10:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "10:30 PM - 11:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/elvis-birthday-concert/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-2-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Evansville Thunderbolts",
         "date": "January 9, 2027",
         "time": "7:00 pm",
@@ -3358,6 +3381,29 @@
         "source": "VBC"
     },
     {
+        "title": "Joshua Slone",
+        "date": "May 6, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:30 PM - 09:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "09:30 PM - 10:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/joshua-slone/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-3-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Carrot Top Live",
         "date": "May 20, 2027",
         "time": "7:30 pm",
@@ -3658,33 +3704,12 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 2, 2026",
+        "date": "Dec 3, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
             "error": "Time TBA",
             "static_impact": 3
-        },
-        "source": "DHI Time.ly Calendar"
-    },
-    {
-        "title": "2026 Mix 96.9 Huntsville Christmas Parade",
-        "date": "Dec 2, 2026",
-        "time": "12:00am",
-        "venue": "@ Downtown Huntsville",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "10:30 PM - 12:00 AM",
-                "impact": 8
-            },
-            "during_event": {
-                "window": "12:00 AM - 02:00 AM",
-                "impact": 10
-            },
-            "departure_rush": {
-                "window": "02:00 AM - 03:00 AM",
-                "impact": 10
-            }
         },
         "source": "DHI Time.ly Calendar"
     },
