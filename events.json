@@ -1,5 +1,28 @@
 [
     {
+        "title": "NEACA Craft Show",
+        "date": "December 4, 2026",
+        "time": "9:00 am",
+        "venue": "VBC South Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "07:30 AM - 09:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "09:00 AM - 11:00 AM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "11:00 AM - 12:00 PM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/neaca-craft-show/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Evansville Thunderbolts",
         "date": "December 4, 2026",
         "time": "7:00 pm",
@@ -43,6 +66,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/fpcta-presents-a-christmas-carol/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-1-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "NEACA Craft Show",
+        "date": "December 5, 2026",
+        "time": "9:00 am",
+        "venue": "VBC South Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "07:30 AM - 09:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "09:00 AM - 11:00 AM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "11:00 AM - 12:00 PM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/neaca-craft-show-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1024x576.png",
         "source": "VBC"
     },
     {
@@ -112,6 +158,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/ali-siddiq-the-custom-fit-tour/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/06/Website-Posts-1920-×-1080-px-1-3-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "NEACA Craft Show",
+        "date": "December 6, 2026",
+        "time": "10:00 am",
+        "venue": "VBC South Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "08:30 AM - 10:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "10:00 AM - 12:00 PM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "12:00 PM - 01:00 PM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/neaca-craft-show-3/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1024x576.png",
         "source": "VBC"
     },
     {
@@ -3704,7 +3773,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 3, 2026",
+        "date": "Dec 4, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
