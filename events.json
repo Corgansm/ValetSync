@@ -1,75 +1,6 @@
 [
     {
         "title": "NEACA Craft Show",
-        "date": "December 4, 2026",
-        "time": "9:00 am",
-        "venue": "VBC South Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "07:30 AM - 09:00 AM",
-                "impact": 1
-            },
-            "during_event": {
-                "window": "09:00 AM - 11:00 AM",
-                "impact": 2
-            },
-            "departure_rush": {
-                "window": "11:00 AM - 12:00 PM",
-                "impact": 2
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/neaca-craft-show/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Huntsville Havoc Vs. Evansville Thunderbolts",
-        "date": "December 4, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Propst Arena",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 8
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:30 PM",
-                "impact": 10
-            },
-            "departure_rush": {
-                "window": "09:30 PM - 10:30 PM",
-                "impact": 10
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/huntsville-havoc-vs-evansville-thunderbolts-2026-12-04-1900/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-13-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "FPCTA presents “A Christmas Carol”",
-        "date": "December 4, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Playhouse",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "09:00 PM - 10:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/fpcta-presents-a-christmas-carol/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "NEACA Craft Show",
         "date": "December 5, 2026",
         "time": "9:00 am",
         "venue": "VBC South Hall",
@@ -3773,7 +3704,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 4, 2026",
+        "date": "Dec 5, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
