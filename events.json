@@ -1,98 +1,6 @@
 [
     {
-        "title": "NEACA Craft Show",
-        "date": "December 5, 2026",
-        "time": "9:00 am",
-        "venue": "VBC South Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "07:30 AM - 09:00 AM",
-                "impact": 1
-            },
-            "during_event": {
-                "window": "09:00 AM - 11:00 AM",
-                "impact": 2
-            },
-            "departure_rush": {
-                "window": "11:00 AM - 12:00 PM",
-                "impact": 2
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/neaca-craft-show-2/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "FPCTA presents “A Christmas Carol”",
-        "date": "December 5, 2026",
-        "time": "1:00 pm",
-        "venue": "VBC Playhouse",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "11:30 AM - 01:00 PM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "01:00 PM - 03:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "03:00 PM - 04:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/fpcta-presents-a-christmas-carol-2/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "2nd Annual A Fly Christmas featuring Adia",
-        "date": "December 5, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Mars Music Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:00 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "09:00 PM - 10:00 PM",
-                "impact": 3
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/2nd-annual-a-fly-christmas-featuring-adia/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-2-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Ali Siddiq: The Custom Fit Tour",
-        "date": "December 5, 2026",
-        "time": "8:00 pm",
-        "venue": "VBC Mark C Smith Concert Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "06:30 PM - 08:00 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "08:00 PM - 11:00 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "11:00 PM - 12:00 AM",
-                "impact": 3
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/ali-siddiq-the-custom-fit-tour/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/06/Website-Posts-1920-×-1080-px-1-3-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "NEACA Craft Show",
+        "title": "CANCELLED – NEACA Craft Show",
         "date": "December 6, 2026",
         "time": "10:00 am",
         "venue": "VBC South Hall",
@@ -111,11 +19,11 @@
             }
         },
         "url": "https://www.vonbrauncenter.com/events/neaca-craft-show-3/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1024x576.png",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/IMG_4707-1024x576.png",
         "source": "VBC"
     },
     {
-        "title": "FPCTA presents “A Christmas Carol”",
+        "title": "POSTPONED – FPCTA presents “A Christmas Carol”",
         "date": "December 6, 2026",
         "time": "1:00 pm",
         "venue": "VBC Playhouse",
@@ -3704,33 +3612,12 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 5, 2026",
+        "date": "Dec 6, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
             "error": "Time TBA",
             "static_impact": 3
-        },
-        "source": "DHI Time.ly Calendar"
-    },
-    {
-        "title": "Tinsel Trail .5K Trot",
-        "date": "Dec 6, 2026",
-        "time": "9:00pm",
-        "venue": "Big Spring Park",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "07:30 PM - 09:00 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "09:00 PM - 11:00 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "11:00 PM - 12:00 AM",
-                "impact": 3
-            }
         },
         "source": "DHI Time.ly Calendar"
     },
@@ -3750,6 +3637,27 @@
             },
             "departure_rush": {
                 "window": "01:00 AM - 02:00 AM",
+                "impact": 3
+            }
+        },
+        "source": "DHI Time.ly Calendar"
+    },
+    {
+        "title": "Tinsel Trail .5K Trot",
+        "date": "Dec 13, 2026",
+        "time": "9:00pm",
+        "venue": "Big Spring Park",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "07:30 PM - 09:00 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "09:00 PM - 11:00 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "11:00 PM - 12:00 AM",
                 "impact": 3
             }
         },
