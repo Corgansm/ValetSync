@@ -2668,6 +2668,29 @@
         "source": "VBC"
     },
     {
+        "title": "Passion Pit – Spring Tour 2027",
+        "date": "March 19, 2027",
+        "time": "8:00 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 PM - 08:00 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "08:00 PM - 11:00 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "11:00 PM - 12:00 AM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/passion-pit-spring-tour-2027/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-5-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Peoria Riverman",
         "date": "March 20, 2027",
         "time": "7:00 pm",
@@ -3727,7 +3750,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 7, 2026",
+        "date": "Dec 8, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
