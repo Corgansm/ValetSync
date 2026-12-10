@@ -1,74 +1,5 @@
 [
     {
-        "title": "Trivia Night",
-        "date": "December 8, 2026",
-        "time": "7:15 pm",
-        "venue": "Von Braun Center",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:45 PM - 07:15 PM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "07:15 PM - 09:15 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "09:15 PM - 10:15 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/trivia-night-2/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Copy-of-Rhythm-1920x1080-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "COC 2026 Redstone Update",
-        "date": "December 9, 2026",
-        "time": "8:00 am",
-        "venue": "VBC Saturn Ballroom",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "06:30 AM - 08:00 AM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "08:00 AM - 10:00 AM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "10:00 AM - 11:00 AM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/coc-2026-redstone-update/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-1-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "FPCTA presents “A Christmas Carol”",
-        "date": "December 9, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Playhouse",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "09:00 PM - 10:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/fpcta-presents-a-christmas-carol-8/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
         "title": "FPCTA presents “A Christmas Carol”",
         "date": "December 10, 2026",
         "time": "7:00 pm",
@@ -232,19 +163,19 @@
     {
         "title": "The Nutcracker",
         "date": "December 12, 2026",
-        "time": "2:30 pm",
+        "time": "2:00 pm",
         "venue": "VBC Mark C Smith Concert Hall",
         "impact_timeline": {
             "arrival_rush": {
-                "window": "01:00 PM - 02:30 PM",
+                "window": "12:30 PM - 02:00 PM",
                 "impact": 2
             },
             "during_event": {
-                "window": "02:30 PM - 04:30 PM",
+                "window": "02:00 PM - 04:00 PM",
                 "impact": 3
             },
             "departure_rush": {
-                "window": "04:30 PM - 05:30 PM",
+                "window": "04:00 PM - 05:00 PM",
                 "impact": 3
             }
         },
@@ -1104,6 +1035,29 @@
         "source": "VBC"
     },
     {
+        "title": "Bama Battle",
+        "date": "January 23, 2027",
+        "time": "8:00 am",
+        "venue": "VBC South Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/bama-battle/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-7-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Pee Dee Ice Cats",
         "date": "January 23, 2027",
         "time": "7:00 pm",
@@ -1170,6 +1124,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/noise-pollution-the-ac-dc-experience/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Noise-Pollution-1920x1080-1-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Bama Battle",
+        "date": "January 24, 2027",
+        "time": "8:00 am",
+        "venue": "VBC South Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/bama-battle-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-7-1024x576.png",
         "source": "VBC"
     },
     {
@@ -2645,6 +2622,29 @@
         "source": "VBC"
     },
     {
+        "title": "Twista & Bizzy Bone “The Truth Tour”",
+        "date": "March 15, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:30 PM - 10:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "10:30 PM - 11:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/twista-bizzy-bone-the-truth-tour/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-6-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Peoria Riverman",
         "date": "March 19, 2027",
         "time": "7:00 pm",
@@ -3750,33 +3750,12 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 8, 2026",
+        "date": "Dec 9, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
             "error": "Time TBA",
             "static_impact": 3
-        },
-        "source": "DHI Time.ly Calendar"
-    },
-    {
-        "title": "Weekly Movement Arts Community Meetup",
-        "date": "Dec 7, 2026",
-        "time": "11:00pm",
-        "venue": "Big Spring Park",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "09:30 PM - 11:00 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "11:00 PM - 01:00 AM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "01:00 AM - 02:00 AM",
-                "impact": 3
-            }
         },
         "source": "DHI Time.ly Calendar"
     },
