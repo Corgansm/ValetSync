@@ -1,28 +1,5 @@
 [
     {
-        "title": "FPCTA presents “A Christmas Carol”",
-        "date": "December 10, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Playhouse",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "09:00 PM - 10:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/fpcta-presents-a-christmas-carol-4/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
         "title": "Rocket City Marathon",
         "date": "December 11, 2026",
         "time": "2:00 pm",
@@ -227,6 +204,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/huntsville-havoc-vs-quad-city-storm-2026-12-12-1900/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-15-2-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "The Nutcracker",
+        "date": "December 12, 2026",
+        "time": "7:30 pm",
+        "venue": "VBC Mark C Smith Concert Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:30 PM - 09:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "09:30 PM - 10:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/the-nutcracker-4/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-1-15-1024x576.png",
         "source": "VBC"
     },
     {
@@ -2001,6 +2001,29 @@
         "source": "VBC"
     },
     {
+        "title": "Roostd Convention",
+        "date": "February 26, 2027",
+        "time": "3:00 pm",
+        "venue": "VBC East Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "01:30 PM - 03:00 PM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "03:00 PM - 05:00 PM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "05:00 PM - 06:00 PM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/roostd-convention/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-8-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Disney On Ice presents Magic in the Stars",
         "date": "February 26, 2027",
         "time": "7:00 pm",
@@ -2044,6 +2067,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/hairball/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-2-10-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Roostd Convention",
+        "date": "February 27, 2027",
+        "time": "9:00 am",
+        "venue": "VBC East Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "07:30 AM - 09:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "09:00 AM - 11:00 AM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "11:00 AM - 12:00 PM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/roostd-convention-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-8-1024x576.png",
         "source": "VBC"
     },
     {
@@ -2136,6 +2182,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/elgar-tchaikovsky/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-14-1-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Roost’d Convention",
+        "date": "February 28, 2027",
+        "time": "9:00 am",
+        "venue": "VBC East Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "07:30 AM - 09:00 AM",
+                "impact": 1
+            },
+            "during_event": {
+                "window": "09:00 AM - 11:00 AM",
+                "impact": 2
+            },
+            "departure_rush": {
+                "window": "11:00 AM - 12:00 PM",
+                "impact": 2
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/roostd-convention-3/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-8-1024x576.png",
         "source": "VBC"
     },
     {
@@ -3450,6 +3519,29 @@
         "source": "VBC"
     },
     {
+        "title": "Crowder: Grace & Glory Tour",
+        "date": "May 8, 2027",
+        "time": "7:00 pm",
+        "venue": "VBC Propst Arena",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "05:30 PM - 07:00 PM",
+                "impact": 8
+            },
+            "during_event": {
+                "window": "07:00 PM - 10:00 PM",
+                "impact": 10
+            },
+            "departure_rush": {
+                "window": "10:00 PM - 11:00 PM",
+                "impact": 10
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/crowder-grace-glory-tour/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-9-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Carrot Top Live",
         "date": "May 20, 2027",
         "time": "7:30 pm",
@@ -3750,7 +3842,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 9, 2026",
+        "date": "Dec 10, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3760,7 +3852,7 @@
         "source": "DHI Time.ly Calendar"
     },
     {
-        "title": "Tinsel Trail .5K Trot",
+        "title": "Tinsel Tail .5K Trot",
         "date": "Dec 13, 2026",
         "time": "9:00pm",
         "venue": "Big Spring Park",
