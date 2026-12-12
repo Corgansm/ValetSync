@@ -1,98 +1,6 @@
 [
     {
         "title": "Rocket City Marathon",
-        "date": "December 11, 2026",
-        "time": "2:00 pm",
-        "venue": "VBC South Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "12:30 PM - 02:00 PM",
-                "impact": 1
-            },
-            "during_event": {
-                "window": "02:00 PM - 04:00 PM",
-                "impact": 2
-            },
-            "departure_rush": {
-                "window": "04:00 PM - 05:00 PM",
-                "impact": 2
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/rocket-city-marathon/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-4-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Huntsville Havoc Vs. Quad City Storm",
-        "date": "December 11, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Propst Arena",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 8
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:30 PM",
-                "impact": 10
-            },
-            "departure_rush": {
-                "window": "09:30 PM - 10:30 PM",
-                "impact": 10
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/huntsville-havoc-vs-quad-city-storm-2026-12-11-1900/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-14-2-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "FPCTA presents “A Christmas Carol”",
-        "date": "December 11, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Playhouse",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "09:00 PM - 10:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/fpcta-presents-a-christmas-carol-5/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-4-1-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "The Nutcracker",
-        "date": "December 11, 2026",
-        "time": "7:30 pm",
-        "venue": "VBC Mark C Smith Concert Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "06:00 PM - 07:30 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "07:30 PM - 09:30 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "09:30 PM - 10:30 PM",
-                "impact": 3
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/the-nutcracker/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/10/Website-Posts-1920-×-1080-px-1-15-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Rocket City Marathon",
         "date": "December 12, 2026",
         "time": "5:00 am",
         "venue": "VBC South Hall",
@@ -3842,7 +3750,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 10, 2026",
+        "date": "Dec 11, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
