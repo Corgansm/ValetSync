@@ -1,28 +1,5 @@
 [
     {
-        "title": "Rocket City Classic",
-        "date": "December 15, 2026",
-        "time": "7:00 pm",
-        "venue": "VBC Propst Arena",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "05:30 PM - 07:00 PM",
-                "impact": 8
-            },
-            "during_event": {
-                "window": "07:00 PM - 09:00 PM",
-                "impact": 10
-            },
-            "departure_rush": {
-                "window": "09:00 PM - 10:00 PM",
-                "impact": 10
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/rocket-city-classic-presented-by-akima-2026-12-15-0000/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/06/Copy-of-Rhythm-1920x1080-3-1024x576.png",
-        "source": "VBC"
-    },
-    {
         "title": "The Flip Tradeshow",
         "date": "December 19, 2026",
         "time": "10:00 am",
@@ -158,29 +135,6 @@
         },
         "url": "https://www.vonbrauncenter.com/events/champagne-showtunes/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-7-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Mars Music Countdown – New Year’s Eve 2026",
-        "date": "December 31, 2026",
-        "time": "9:00 pm",
-        "venue": "VBC Mars Music Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "07:30 PM - 09:00 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "09:00 PM - 11:00 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "11:00 PM - 12:00 AM",
-                "impact": 3
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/mars-music-countdown-new-years-eve-2026/",
-        "image": "https://www.vonbrauncenter.com/wp-content/themes/vonbrauncenter/assets/img/placeholder.webp",
         "source": "VBC"
     },
     {
@@ -1242,6 +1196,29 @@
         "source": "VBC"
     },
     {
+        "title": "Bingo Loco",
+        "date": "February 6, 2027",
+        "time": "7:00 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "05:30 PM - 07:00 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:00 PM - 09:00 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "09:00 PM - 10:00 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/bingo-loco-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-11-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Canadian Brass",
         "date": "February 6, 2027",
         "time": "7:30 pm",
@@ -1331,6 +1308,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/the-wiz-touring-2027-02-10-1900/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/07/Website-Posts-1920-×-1080-px-1-1-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Liverpool Legends",
+        "date": "February 10, 2027",
+        "time": "7:00 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "05:30 PM - 07:00 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:00 PM - 10:00 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "10:00 PM - 11:00 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/liverpool-legends/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-10-1024x576.png",
         "source": "VBC"
     },
     {
