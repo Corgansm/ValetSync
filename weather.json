@@ -1,12 +1,7 @@
 {
-    "2026-12-16": {
-        "condition": "Sunny",
-        "is_raining": true,
-        "is_storming": false
-    },
     "2026-12-17": {
-        "condition": "Chance Rain Showers then Mostly Cloudy",
-        "is_raining": true,
+        "condition": "Mostly Cloudy",
+        "is_raining": false,
         "is_storming": false
     },
     "2026-12-18": {
@@ -30,7 +25,12 @@
         "is_storming": false
     },
     "2026-12-22": {
-        "condition": "Mostly Sunny then Chance Rain Showers",
+        "condition": "Chance Rain Showers",
+        "is_raining": true,
+        "is_storming": false
+    },
+    "2026-12-23": {
+        "condition": "Rain Showers Likely",
         "is_raining": true,
         "is_storming": false
     }
