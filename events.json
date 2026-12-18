@@ -3266,6 +3266,29 @@
         "source": "VBC"
     },
     {
+        "title": "Vinyl Lollipops Rockfest",
+        "date": "May 22, 2027",
+        "time": "3:00 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "01:30 PM - 03:00 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "03:00 PM - 05:00 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "05:00 PM - 06:00 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/vinyl-lollipops-rockfest/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Vi-nyl-Lollipops-ROCKFEST-1024x576.jpg",
+        "source": "VBC"
+    },
+    {
         "title": "Brad Williams: The Big & Small Tour",
         "date": "May 23, 2027",
         "time": "7:00 pm",
@@ -3543,7 +3566,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 17, 2026",
+        "date": "Dec 18, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
