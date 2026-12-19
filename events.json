@@ -1472,6 +1472,29 @@
         "source": "VBC"
     },
     {
+        "title": "Electric Avenue – the 80’s MTV Experience",
+        "date": "February 13, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:30 PM - 09:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "09:30 PM - 10:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/electric-avenue-the-80s-mtv-experience-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-12-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "The Wiz",
         "date": "February 14, 2027",
         "time": "1:00 pm",
@@ -3269,19 +3292,19 @@
         "title": "Vinyl Lollipops Rockfest",
         "date": "May 22, 2027",
         "time": "3:00 pm",
-        "venue": "VBC Mars Music Hall",
+        "venue": "VBC Playhouse",
         "impact_timeline": {
             "arrival_rush": {
                 "window": "01:30 PM - 03:00 PM",
-                "impact": 2
+                "impact": 0
             },
             "during_event": {
                 "window": "03:00 PM - 05:00 PM",
-                "impact": 3
+                "impact": 1
             },
             "departure_rush": {
                 "window": "05:00 PM - 06:00 PM",
-                "impact": 3
+                "impact": 1
             }
         },
         "url": "https://www.vonbrauncenter.com/events/vinyl-lollipops-rockfest/",
@@ -3566,7 +3589,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 18, 2026",
+        "date": "Dec 19, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
