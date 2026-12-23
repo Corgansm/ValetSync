@@ -1495,6 +1495,29 @@
         "source": "VBC"
     },
     {
+        "title": "Ailey II – The Next Generation Of Dance Founded by Alvin Ailey",
+        "date": "February 20, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Mark C Smith Concert Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "07:30 PM - 09:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "09:30 PM - 10:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/ailey-ii-the-next-generation-of-dance-founded-by-alvin-ailey-2027-02-20-1930/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-13-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Birmingham Bulls",
         "date": "February 21, 2027",
         "time": "5:00 pm",
@@ -3543,33 +3566,12 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 22, 2026",
+        "date": "Dec 23, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
             "error": "Time TBA",
             "static_impact": 3
-        },
-        "source": "DHI Time.ly Calendar"
-    },
-    {
-        "title": "Weekly Movement Arts Community Meetup",
-        "date": "Dec 21, 2026",
-        "time": "11:00pm",
-        "venue": "Big Spring Park",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "09:30 PM - 11:00 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "11:00 PM - 01:00 AM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "01:00 AM - 02:00 AM",
-                "impact": 3
-            }
         },
         "source": "DHI Time.ly Calendar"
     },
