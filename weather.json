@@ -1,9 +1,4 @@
 {
-    "2026-12-23": {
-        "condition": "Rain Showers",
-        "is_raining": true,
-        "is_storming": false
-    },
     "2026-12-24": {
         "condition": "Partly Sunny",
         "is_raining": false,
@@ -30,7 +25,12 @@
         "is_storming": false
     },
     "2026-12-29": {
-        "condition": "Sunny",
+        "condition": "Mostly Sunny",
+        "is_raining": false,
+        "is_storming": false
+    },
+    "2026-12-30": {
+        "condition": "Mostly Sunny",
         "is_raining": false,
         "is_storming": false
     }
