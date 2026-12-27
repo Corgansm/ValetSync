@@ -1,16 +1,11 @@
 {
-    "2026-12-26": {
-        "condition": "Sunny",
-        "is_raining": true,
-        "is_storming": false
-    },
     "2026-12-27": {
-        "condition": "Rain Showers",
+        "condition": "Chance Rain Showers",
         "is_raining": true,
         "is_storming": false
     },
     "2026-12-28": {
-        "condition": "Mostly Sunny",
+        "condition": "Mostly Cloudy",
         "is_raining": false,
         "is_storming": false
     },
@@ -30,8 +25,13 @@
         "is_storming": false
     },
     "2027-01-01": {
-        "condition": "Partly Sunny then Slight Chance Rain Showers",
+        "condition": "Partly Sunny",
         "is_raining": true,
+        "is_storming": false
+    },
+    "2027-01-02": {
+        "condition": "Mostly Sunny",
+        "is_raining": false,
         "is_storming": false
     }
 }
