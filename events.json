@@ -1,5 +1,51 @@
 [
     {
+        "title": "Exposure Youth Camp",
+        "date": "December 28, 2026",
+        "time": "8:00 am",
+        "venue": "Von Braun Center",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "08:00 AM - 02:00 PM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "02:00 PM - 03:00 PM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/exposure-youth-camp/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-14-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Exposure Youth Camp",
+        "date": "December 29, 2026",
+        "time": "8:00 am",
+        "venue": "Von Braun Center",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "08:00 AM - 02:00 PM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "02:00 PM - 03:00 PM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/exposure-youth-camp-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-14-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Huntsville Havoc Vs. Macon Mayhem",
         "date": "December 29, 2026",
         "time": "7:00 pm",
@@ -20,6 +66,52 @@
         },
         "url": "https://www.vonbrauncenter.com/events/huntsville-havoc-vs-macon-mayhem-2026-12-29-1900/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-17-1-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Exposure Youth Camp",
+        "date": "December 30, 2026",
+        "time": "8:00 am",
+        "venue": "Von Braun Center",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "08:00 AM - 02:00 PM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "02:00 PM - 03:00 PM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/exposure-youth-camp-3/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-14-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Gator Bowl Watch Party",
+        "date": "December 30, 2026",
+        "time": "10:30 am",
+        "venue": "VBC Mars Music Hall",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "09:00 AM - 10:30 AM",
+                "impact": 2
+            },
+            "during_event": {
+                "window": "10:30 AM - 12:30 PM",
+                "impact": 3
+            },
+            "departure_rush": {
+                "window": "12:30 PM - 01:30 PM",
+                "impact": 3
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/gator-bowl-watch-party/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-15-1024x576.png",
         "source": "VBC"
     },
     {
@@ -1058,6 +1150,29 @@
         "source": "VBC"
     },
     {
+        "title": "Come From Away",
+        "date": "February 5, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Playhouse",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "07:30 PM - 09:30 PM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "09:30 PM - 10:30 PM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/come-from-away-9/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-17-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "David Cross: Fake Joy",
         "date": "February 5, 2027",
         "time": "8:00 pm",
@@ -1147,6 +1262,52 @@
         },
         "url": "https://www.vonbrauncenter.com/events/canadian-brass/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-11-1-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Come From Away",
+        "date": "February 6, 2027",
+        "time": "7:30 pm",
+        "venue": "VBC Playhouse",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:00 PM - 07:30 PM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "07:30 PM - 09:30 PM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "09:30 PM - 10:30 PM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/come-from-away-10/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-17-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Come From Away",
+        "date": "February 7, 2027",
+        "time": "2:00 pm",
+        "venue": "VBC Playhouse",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "12:30 PM - 02:00 PM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "02:00 PM - 04:00 PM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "04:00 PM - 05:00 PM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/come-from-away-11/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-17-1024x576.png",
         "source": "VBC"
     },
     {
@@ -3543,7 +3704,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 27, 2026",
+        "date": "Dec 28, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
