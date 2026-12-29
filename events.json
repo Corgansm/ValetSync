@@ -1,29 +1,6 @@
 [
     {
         "title": "Exposure Youth Camp",
-        "date": "December 28, 2026",
-        "time": "8:00 am",
-        "venue": "Von Braun Center",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "06:30 AM - 08:00 AM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "08:00 AM - 02:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "02:00 PM - 03:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/exposure-youth-camp/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-14-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Exposure Youth Camp",
         "date": "December 29, 2026",
         "time": "8:00 am",
         "venue": "Von Braun Center",
@@ -3704,7 +3681,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 28, 2026",
+        "date": "Dec 29, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
