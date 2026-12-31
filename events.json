@@ -1,51 +1,5 @@
 [
     {
-        "title": "Exposure Youth Camp",
-        "date": "December 30, 2026",
-        "time": "8:00 am",
-        "venue": "Von Braun Center",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "06:30 AM - 08:00 AM",
-                "impact": 0
-            },
-            "during_event": {
-                "window": "08:00 AM - 02:00 PM",
-                "impact": 1
-            },
-            "departure_rush": {
-                "window": "02:00 PM - 03:00 PM",
-                "impact": 1
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/exposure-youth-camp-3/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-14-1024x576.png",
-        "source": "VBC"
-    },
-    {
-        "title": "Gator Bowl Watch Party",
-        "date": "December 30, 2026",
-        "time": "10:30 am",
-        "venue": "VBC Mars Music Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "09:00 AM - 10:30 AM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "10:30 AM - 12:30 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "12:30 PM - 01:30 PM",
-                "impact": 3
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/gator-bowl-watch-party/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-15-1024x576.png",
-        "source": "VBC"
-    },
-    {
         "title": "Champagne & Showtunes",
         "date": "December 31, 2026",
         "time": "7:30 pm",
@@ -2415,6 +2369,98 @@
         "source": "VBC"
     },
     {
+        "title": "Conference USA",
+        "date": "March 9, 2027",
+        "time": "8:00 am",
+        "venue": "VBC Propst Arena",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 8
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 10
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 10
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/conference-usa/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-16-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Conference USA",
+        "date": "March 10, 2027",
+        "time": "8:00 am",
+        "venue": "VBC Propst Arena",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 8
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 10
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 10
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/conference-usa-2/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-16-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Conference USA",
+        "date": "March 11, 2027",
+        "time": "8:00 am",
+        "venue": "VBC Propst Arena",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 8
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 10
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 10
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/conference-usa-3/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-16-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Conference USA",
+        "date": "March 12, 2027",
+        "time": "8:00 am",
+        "venue": "VBC Propst Arena",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 8
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 10
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 10
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/conference-usa-4/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-16-1024x576.png",
+        "source": "VBC"
+    },
+    {
         "title": "Ben Rector & Friends with Jon McLaughlin and Josh Jenkins",
         "date": "March 12, 2027",
         "time": "7:30 pm",
@@ -2435,6 +2481,29 @@
         },
         "url": "https://www.vonbrauncenter.com/events/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2027-03-12-1930/",
         "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/11/Website-Posts-1920-×-1080-px-1-5-1024x576.png",
+        "source": "VBC"
+    },
+    {
+        "title": "Conference USA",
+        "date": "March 13, 2027",
+        "time": "8:00 am",
+        "venue": "Von Braun Center",
+        "impact_timeline": {
+            "arrival_rush": {
+                "window": "06:30 AM - 08:00 AM",
+                "impact": 0
+            },
+            "during_event": {
+                "window": "08:00 AM - 10:00 AM",
+                "impact": 1
+            },
+            "departure_rush": {
+                "window": "10:00 AM - 11:00 AM",
+                "impact": 1
+            }
+        },
+        "url": "https://www.vonbrauncenter.com/events/conference-usa-5/",
+        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/12/Website-Posts-1920-×-1080-px-16-1024x576.png",
         "source": "VBC"
     },
     {
@@ -3635,7 +3704,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 30, 2026",
+        "date": "Dec 31, 2026",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
