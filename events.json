@@ -1,28 +1,5 @@
 [
     {
-        "title": "Champagne & Showtunes",
-        "date": "December 31, 2026",
-        "time": "7:30 pm",
-        "venue": "VBC Mark C Smith Concert Hall",
-        "impact_timeline": {
-            "arrival_rush": {
-                "window": "06:00 PM - 07:30 PM",
-                "impact": 2
-            },
-            "during_event": {
-                "window": "07:30 PM - 09:30 PM",
-                "impact": 3
-            },
-            "departure_rush": {
-                "window": "09:30 PM - 10:30 PM",
-                "impact": 3
-            }
-        },
-        "url": "https://www.vonbrauncenter.com/events/champagne-showtunes/",
-        "image": "https://www.vonbrauncenter.com/wp-content/uploads/2026/08/Website-Posts-1920-×-1080-px-7-1024x576.png",
-        "source": "VBC"
-    },
-    {
         "title": "Huntsville Havoc Vs. Athens Rock Lobsters",
         "date": "January 3, 2027",
         "time": "5:00 pm",
@@ -3704,7 +3681,7 @@
     },
     {
         "title": "Tinsel Trail - Open Daily",
-        "date": "Dec 31, 2026",
+        "date": "Jan 1, 2027",
         "time": "Time TBA",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3715,7 +3692,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Jan 4, 2026",
+        "date": "Jan 4, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3736,7 +3713,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Jan 11, 2026",
+        "date": "Jan 11, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3757,7 +3734,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Jan 18, 2026",
+        "date": "Jan 18, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3778,7 +3755,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Jan 25, 2026",
+        "date": "Jan 25, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3799,7 +3776,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Feb 1, 2026",
+        "date": "Feb 1, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3820,7 +3797,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Feb 8, 2026",
+        "date": "Feb 8, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3841,7 +3818,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Feb 15, 2026",
+        "date": "Feb 15, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3862,7 +3839,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Feb 22, 2026",
+        "date": "Feb 22, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3883,7 +3860,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Mar 1, 2026",
+        "date": "Mar 1, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3904,7 +3881,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Mar 8, 2026",
+        "date": "Mar 8, 2027",
         "time": "11:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3925,7 +3902,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Mar 15, 2026",
+        "date": "Mar 15, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3946,7 +3923,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Mar 22, 2026",
+        "date": "Mar 22, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3967,7 +3944,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Mar 29, 2026",
+        "date": "Mar 29, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -3988,7 +3965,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Apr 5, 2026",
+        "date": "Apr 5, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -4009,7 +3986,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Apr 12, 2026",
+        "date": "Apr 12, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -4030,7 +4007,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Apr 19, 2026",
+        "date": "Apr 19, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -4051,7 +4028,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "Apr 26, 2026",
+        "date": "Apr 26, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
@@ -4072,7 +4049,7 @@
     },
     {
         "title": "Weekly Movement Arts Community Meetup",
-        "date": "May 3, 2026",
+        "date": "May 3, 2027",
         "time": "10:00pm",
         "venue": "Big Spring Park",
         "impact_timeline": {
