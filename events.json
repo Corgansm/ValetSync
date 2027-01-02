@@ -3680,17 +3680,6 @@
         "source": "VBC"
     },
     {
-        "title": "Tinsel Trail - Open Daily",
-        "date": "Jan 1, 2027",
-        "time": "Time TBA",
-        "venue": "Big Spring Park",
-        "impact_timeline": {
-            "error": "Time TBA",
-            "static_impact": 3
-        },
-        "source": "DHI Time.ly Calendar"
-    },
-    {
         "title": "Weekly Movement Arts Community Meetup",
         "date": "Jan 4, 2027",
         "time": "11:00pm",
